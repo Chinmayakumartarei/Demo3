@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\constructor check\constructor check\bin\Debug\constructor check.exe.config
+C:\Users\HP\source\repos\constructor check\constructor check\bin\Debug\constructor check.exe
+C:\Users\HP\source\repos\constructor check\constructor check\bin\Debug\constructor check.pdb
+C:\Users\HP\source\repos\constructor check\constructor check\obj\Debug\constructor check.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\constructor check\constructor check\obj\Debug\constructor check.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\constructor check\constructor check\obj\Debug\constructor check.exe
+C:\Users\HP\source\repos\constructor check\constructor check\obj\Debug\constructor check.pdb
